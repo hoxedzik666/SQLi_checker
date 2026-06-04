@@ -1,0 +1,5 @@
+python-dotenv
+colorama
+requests
+urllib3
+psutil
